@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">Ultron</string>
+
+    <!-- Auth / Sign-In -->
+    <string name="auth_brand_wordmark">ULTRON</string>
+    <string name="auth_system_tag">NEURAL CORE • BILINGUAL VOICE</string>
+    <string name="auth_headline">Your personal voice &amp; chat intelligence.</string>
+    <string name="auth_subtitle">Speak naturally in English, Hindi, or Hinglish with real-time Gemini reasoning and synced conversation history.</string>
+    <string name="auth_google_button">Sign in with Google</string>
+    <string name="auth_signing_in">Authenticating…</string>
+    <string name="auth_security_note">Secured with Google Sign-In &amp; App Check</string>
+    <string name="auth_error_missing_client_id">Google Sign-In configuration missing. Please verify Firebase setup.</string>
+    <string name="auth_error_unexpected_credential">Unexpected credential returned. Please try again.</string>
+    <string name="auth_error_generic">Sign-in failed. Please try again.</string>
+    <string name="cd_auth_backdrop">Ultron ambient dark obsidian and crimson horizon backdrop</string>
+    <string name="cd_auth_emblem">Ultron reactor core emblem</string>
+
+    <!-- Top Command Bar & Navigation -->
+    <string name="cd_open_history">Open chat history</string>
+    <string name="cd_new_chat">Start new chat</string>
+    <string name="cd_auto_speak_on">Auto-speak enabled. Tap to mute.</string>
+    <string name="cd_auto_speak_off">Auto-speak muted. Tap to enable.</string>
+    <string name="cd_assistant_controls">Open hands-free assistant and device commands</string>
+    <string name="lang_en_short">EN</string>
+    <string name="lang_hi_short">हि</string>
+    <string name="cd_switch_language_en">Switch voice input to English</string>
+    <string name="cd_switch_language_hi">Switch voice input to Hindi</string>
+
+    <!-- Core Status Labels -->
+    <string name="core_status_idle">STANDBY • READY</string>
+    <string name="core_status_listening">LISTENING • RELEASE TO SEND</string>
+    <string name="core_status_listening_tap">LISTENING • TAP MIC TO STOP</string>
+    <string name="core_status_cancel_hint">SLIDE UP TO CANCEL</string>
+    <string name="core_status_thinking">THINKING • ANALYZING</string>
+    <string name="core_status_streaming">RESPONDING • LIVE</string>
+    <string name="core_status_speaking">SPEAKING • ACTIVE</string>
+    <string name="core_stop_speaking">Stop Speaking</string>
+    <string name="cd_ultron_core">Animated Ultron circular energy core</string>
+
+    <!-- Voice Engine Badges -->
+    <string name="voice_engine_elevenlabs">ELEVENLABS HD</string>
+    <string name="voice_engine_device_tts">DEVICE VOICE</string>
+    <string name="voice_engine_muted">VOICE MUTED</string>
+    <string name="voice_notice_missing_keys">ElevenLabs API key not set — using built-in device voice. Add ELEVENLABS_API_KEY in AI Studio Secrets for HD synthesis.</string>
+    <string name="voice_notice_fallback_reason">ElevenLabs unavailable (%1$s) — using built-in device voice.</string>
+
+    <!-- Empty State & Starter Prompts -->
+    <string name="empty_greeting">How can I assist you?</string>
+    <string name="empty_subgreeting">Tap the core, tap the mic, or hold to speak in English or हिंदी.</string>
+    <string name="prompt_chip_1_label">Brief me in English</string>
+    <string name="prompt_chip_1_text">Introduce yourself as Ultron in two sharp sentences and tell me 3 ways you can boost my productivity today.</string>
+    <string name="prompt_chip_2_label">हिंदी में बात करें</string>
+    <string name="prompt_chip_2_text">नमस्ते अल्ट्रॉन! आज का दिन प्रोडक्टिव बनाने के लिए मुझे 3 आसान सुझाव दो।</string>
+    <string name="prompt_chip_3_label">Phone command (Hinglish)</string>
+    <string name="prompt_chip_3_text">Battery kitni hai aur abhi time kya hua hai?</string>
+
+    <!-- Chat Feed & Message Actions -->
+    <string name="role_user">YOU</string>
+    <string name="role_assistant">ULTRON</string>
+    <string name="badge_voice">VOICE</string>
+    <string name="cd_replay_message">Play message aloud</string>
+    <string name="cd_stop_message">Stop audio playback</string>
+    <string name="cd_copy_message">Copy message text</string>
+    <string name="snackbar_copied">Copied to clipboard</string>
+    <string name="thinking_placeholder">Synthesizing response…</string>
+
+    <!-- Composer & Push-to-Talk -->
+    <string name="composer_placeholder_en">Ask Ultron anything…</string>
+    <string name="composer_placeholder_hi">अल्ट्रॉन से कुछ भी पूछें…</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_mic_button">Microphone button. Hold to talk or tap for voice input.</string>
+    <string name="ptt_hint">Hold mic to push-to-talk • Tap to dictate</string>
+    <string name="ptt_listening_placeholder">Listening for your voice…</string>
+    <string name="ptt_cancelled">Voice input cancelled</string>
+    <string name="speech_unavailable">Speech recognition is not available on this device. Please use text chat.</string>
+
+    <!-- Microphone Permission Dialog -->
+    <string name="mic_permission_title">Enable Microphone Access</string>
+    <string name="mic_permission_body">Ultron uses your device microphone only when you press or hold the mic button to transcribe your voice in English or Hindi. Audio is never recorded in the background.</string>
+    <string name="mic_permission_denied_body">Microphone permission was denied. Enable it in Android App Settings to use push-to-talk voice input, or continue chatting with text anytime.</string>
+    <string name="mic_permission_allow">Allow Microphone</string>
+    <string name="mic_permission_settings">Open Settings</string>
+    <string name="mic_permission_cancel">Not Now</string>
+
+    <!-- History Drawer / Side Pane -->
+    <string name="history_title">CHAT HISTORY</string>
+    <string name="history_new_session">New Conversation</string>
+    <string name="history_empty">No saved conversations yet.\nStart speaking or typing to begin.</string>
+    <string name="history_loading">Loading conversations…</string>
+    <string name="history_local_storage_note">Saved on this device • Direct access</string>
+    <string name="cd_delete_conversation">Delete conversation</string>
+    <string name="delete_dialog_title">Delete conversation?</string>
+    <string name="delete_dialog_body">This permanently removes all messages in this session from this device.</string>
+    <string name="delete_dialog_confirm">Delete</string>
+    <string name="delete_dialog_cancel">Cancel</string>
+
+    <!-- Errors & Retry -->
+    <string name="action_retry">Retry</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="error_timeout">Response timed out. Please try again.</string>
+    <string name="error_empty_response">Ultron returned an empty response. Please retry.</string>
+    <string name="error_generic_ai">Unable to reach Gemini right now. Please try again.</string>
+    <string name="error_speech_no_match">Didn\'t catch that. Hold the mic and speak clearly.</string>
+    <string name="error_speech_network">Speech recognition needs a network connection.</string>
+
+    <!-- Unlocked Assistant Controls & Wake-Word Service -->
+    <string name="assistant_sheet_title">Assistant &amp; Phone Controls</string>
+    <string name="assistant_sheet_subtitle">Unlocked voice wake, follow-up mode &amp; live commands</string>
+    <string name="assistant_wake_title">Unlocked Voice Wake (\"Hello Ultron\")</string>
+    <string name="assistant_wake_desc">Listens for \"Hello Ultron\", \"Hey Ultron\", or \"हेलो अल्ट्रॉन\" while your phone is unlocked. Automatically pauses when the screen locks and resumes when you unlock.</string>
+    <string name="assistant_state_off">OFF • TAP TO ENABLE</string>
+    <string name="assistant_state_standby">ACTIVE • SAY \"HELLO ULTRON\"</string>
+    <string name="assistant_state_listening">LISTENING • UNLOCKED</string>
+    <string name="assistant_state_paused_lock">PAUSED • SCREEN LOCKED</string>
+    <string name="assistant_state_processing">EXECUTING COMMAND…</string>
+    <string name="assistant_banner_active">HANDS-FREE ON • SAY \"HELLO ULTRON\"</string>
+    <string name="assistant_followup_title">Hands-Free Follow-Up</string>
+    <string name="assistant_followup_desc">Automatically listens for your next voice command after Ultron finishes speaking inside the app.</string>
+    <string name="assistant_set_default_button">Set as Default Digital Assistant</string>
+    <string name="assistant_quick_tile_tip">Tip: You can also add the \"Ultron\" tile to your Android Quick Settings shade to summon voice control from any screen.</string>
+    <string name="assistant_commands_heading">TAP TO TEST PHONE COMMANDS</string>
+    <string name="assistant_privacy_note">Android safety: Never listens when the phone is switched off or locked. Flashlight, volume, alarms, timers, and apps run directly; calls, SMS, and WhatsApp open pre-filled for your confirmation; Wi-Fi &amp; Bluetooth open Android quick panels.</string>
+    <string name="assistant_error_no_mic_permission">Microphone permission is required for unlocked voice wake.</string>
+    <string name="snackbar_wake_enabled">Unlocked wake listening enabled — say \"Hello Ultron\"</string>
+    <string name="snackbar_wake_disabled">Unlocked wake listening stopped</string>
+
+    <!-- Foreground Service Notification & Quick Settings Tile -->
+    <string name="notif_channel_name">Ultron Hands-Free Standby</string>
+    <string name="notif_channel_desc">Shows when Ultron is listening for \"Hello Ultron\" on your unlocked phone.</string>
+    <string name="notif_title">Ultron Assistant</string>
+    <string name="notif_status_ready">Active while unlocked • Say \"Hello Ultron\"</string>
+    <string name="notif_status_paused_locked">Paused while screen is locked</string>
+    <string name="notif_status_listening_command">Listening for your command…</string>
+    <string name="notif_status_processing">Running: %1$s</string>
+    <string name="notif_action_speak">Speak Now</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="tile_subtitle_active">Standby ON</string>
+    <string name="tile_subtitle_tap">Tap to speak</string>
+</resources>

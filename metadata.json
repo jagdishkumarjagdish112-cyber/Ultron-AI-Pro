@@ -1,0 +1,6 @@
+{
+  "name": "Ultron",
+  "description": "Futuristic personal AI assistant with an animated glowing crimson core, bilingual Hindi and English Gemini streaming chat, push-to-talk voice input, ElevenLabs speech output, and cloud-synced history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
