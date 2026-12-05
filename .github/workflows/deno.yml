@@ -21,6 +21,13 @@ jobs:
           echo "ELEVENLABS_API_KEY=${{ secrets.ELEVENLABS_API_KEY }}" > .env
           echo "ELEVENLABS_VOICE_ID=${{ secrets.ELEVENLABS_VOICE_ID }}" >> .env
 
+      - name: Create google-services.json
+        run: |
+          mkdir -p app
+          cat << 'EOF' > app/google-services.json
+          ${{ secrets.GOOGLE_SERVICES_JSON }}
+          EOF
+
       - name: Create debug keystore if missing
         run: |
           if [ ! -f debug.keystore ]; then
